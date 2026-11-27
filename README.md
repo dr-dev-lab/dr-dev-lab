@@ -39,9 +39,9 @@
 
 <div align="center">
 
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-0d0d0d?style=for-the-badge&logo=whatsapp&logoColor=B22222)](https://wa.me/94761480834)
-[![Telegram](https://img.shields.io/badge/Telegram-0d0d0d?style=for-the-badge&logo=telegram&logoColor=B22222)](https://t.me/YOUR_USERNAME)
-[![Instagram](https://img.shields.io/badge/Instagram-0d0d0d?style=for-the-badge&logo=instagram&logoColor=B22222)](https://instagram.com/YOUR_USERNAME)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-0d0d0d?style=for-the-badge&logo=whatsapp&logoColor=B22222)](https://whatsapp.com/channel/0029VbDn1XQ5q08VRc8TvJ2Q)
+[![Telegram](https://img.shields.io/badge/Telegram-0d0d0d?style=for-the-badge&logo=telegram&logoColor=B22222)](https://t.me/@chamodm2008)
+[![Instagram](https://img.shields.io/badge/Instagram-0d0d0d?style=for-the-badge&logo=instagram&logoColor=B22222)](https://www.instagram.com/chamodz_?jplx=NG5venZtdmdsaXcy)
 [![Email](https://img.shields.io/badge/Email-0d0d0d?style=for-the-badge&logo=gmail&logoColor=B22222)](doctordeveloperofc@gmail.com)
 
 <img src="assets/footer.svg" width="100%" alt="footer"/>
