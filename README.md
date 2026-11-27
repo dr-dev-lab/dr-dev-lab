@@ -11,11 +11,11 @@
 ## 🩺 About Me
 
 ```text
-👤 Name       : YOUR NAME
-🎭 Alias      : YOUR ALIAS
+👤 Name       : Chamod Mihiranga ( Chamod Tech Lk )
+🎭 Alias      : DR.DEV </>
 📍 Location   : Sri Lanka 🇱🇰
 💼 Role       : WhatsApp Bot Developer
-🧪 Working on : Custom WhatsApp bots & automation tools
+🧪 Team       : Dark Tech Zone 
 🌱 Learning   : Backend, APIs, Cloud hosting
 ```
 
@@ -31,9 +31,7 @@
 
 | Project | Description | Link |
 |---------|-------------|------|
-| 🤖 **Bot Name 1** | Multi-device WhatsApp bot with commands, stickers & downloaders | [View](https://github.com/YOUR_USERNAME/bot-1) |
-| 💊 **Bot Name 2** | Group management & anti-spam WhatsApp bot | [View](https://github.com/YOUR_USERNAME/bot-2) |
-| 🔬 **Bot Name 3** | AI-powered chat bot for WhatsApp | [View](https://github.com/YOUR_USERNAME/bot-3) |
+| 🪷 **Akira Mini** | Multi-device WhatsApp bot with commands, Fully open source | [View](soon..!) |
 
 ---
 
@@ -41,10 +39,10 @@
 
 <div align="center">
 
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-0d0d0d?style=for-the-badge&logo=whatsapp&logoColor=B22222)](https://wa.me/94XXXXXXXXX)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-0d0d0d?style=for-the-badge&logo=whatsapp&logoColor=B22222)](https://wa.me/94761480834)
 [![Telegram](https://img.shields.io/badge/Telegram-0d0d0d?style=for-the-badge&logo=telegram&logoColor=B22222)](https://t.me/YOUR_USERNAME)
 [![Instagram](https://img.shields.io/badge/Instagram-0d0d0d?style=for-the-badge&logo=instagram&logoColor=B22222)](https://instagram.com/YOUR_USERNAME)
-[![Email](https://img.shields.io/badge/Email-0d0d0d?style=for-the-badge&logo=gmail&logoColor=B22222)](mailto:your@email.com)
+[![Email](https://img.shields.io/badge/Email-0d0d0d?style=for-the-badge&logo=gmail&logoColor=B22222)](doctordeveloperofc@gmail.com)
 
 <img src="assets/footer.svg" width="100%" alt="footer"/>
 
