@@ -41,7 +41,7 @@
 <circle cx="11" cy="-12" r="4.5" fill="#d12a2a" filter="url(#glow)"><animate attributeName="opacity" values=".35;1;.35" dur="2.5s" repeatCount="indefinite"/></circle>
 </g>
 <!-- title -->
-<text x="450" y="268" text-anchor="middle" font-family="Georgia,serif" font-size="38" font-weight="700" fill="#e6e0d6" letter-spacing="6" filter="url(#glow)">YOUR NAME<animate attributeName="opacity" values="0;1" dur="2s" fill="freeze"/></text>
+<text x="450" y="268" text-anchor="middle" font-family="Georgia,serif" font-size="38" font-weight="700" fill="#e6e0d6" letter-spacing="6" filter="url(#glow)">DOCTOR DEV<animate attributeName="opacity" values="0;1" dur="2s" fill="freeze"/></text>
 <text x="450" y="298" text-anchor="middle" font-family="monospace" font-size="16" fill="#b22222" letter-spacing="4">WHATSAPP BOT DEVELOPER<animate attributeName="opacity" values="1;.5;1" dur="4s" repeatCount="indefinite"/></text>
 <!-- flying crows -->
 <use xlink:href="#crow" href="#crow"><animateMotion dur="16s" repeatCount="indefinite" path="M-40,70 Q300,10 600,80 T960,40"/></use>
